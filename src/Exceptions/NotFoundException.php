@@ -1,5 +1,7 @@
 <?php
+
 declare(strict_types=1);
+
 namespace Ziyoren\HtmlPdf\Exceptions;
 
 class NotFoundException extends PdfSdkException
