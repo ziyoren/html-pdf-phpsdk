@@ -13,6 +13,16 @@ class Margin
         public ?string $left = '20px'
     ) {}
 
+    public static function fromArray(array $data): self
+    {
+        return new self(
+            top: $data['top'] ?? '20px',
+            right: $data['right'] ?? '20px',
+            bottom: $data['bottom'] ?? '20px',
+            left: $data['left'] ?? '20px'
+        );
+    }
+
     public function toArray(): array
     {
         return [
